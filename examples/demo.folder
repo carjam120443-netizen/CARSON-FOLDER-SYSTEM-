@@ -1,0 +1,9 @@
+{
+  "format": "CarsonFolder",
+  "version": "1.0",
+  "name": "Demo Folder",
+  "description": "An example Carson Folder System manifest.",
+  "created": "2026-12-10T19:00:00.0000000-05:00",
+  "creator": "Carson",
+  "status": "Operational"
+}
