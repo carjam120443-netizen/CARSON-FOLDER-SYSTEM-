@@ -5,7 +5,7 @@ param(
     [ValidateSet("Help", "Init", "Info", "Validate", "Read")]
     [string]$Command = "Help",
 
-    [string]$Path = ".\\demo.folder",
+    [string]$Path = ".\demo.folder",
 
     [string]$Name = "New Carson Folder",
 
@@ -37,7 +37,7 @@ function Get-FolderManifest {
 
 function Show-Help {
     Write-Host "CARSON FOLDER SYSTEM" -ForegroundColor Cyan
-    Write-Host "Usage: .\\CarsonFolderSystem.ps1 -Command <Help|Init|Info|Validate|Read> -Path <file.folder>"
+    Write-Host "Usage: .\CarsonFolderSystem.ps1 -Command <Help|Init|Info|Validate|Read> -Path <file.folder>"
     Write-Host ""
     Write-Host "Commands:"
     Write-Host "  Init      Create a new .folder manifest"
@@ -46,7 +46,7 @@ function Show-Help {
     Write-Host "  Read      Print the manifest as JSON"
     Write-Host ""
     Write-Host "Example:"
-    Write-Host '  .\\CarsonFolderSystem.ps1 -Command Init -Path .\\demo.folder'
+    Write-Host '  .\CarsonFolderSystem.ps1 -Command Init -Path .\demo.folder'
 }
 
 try {
